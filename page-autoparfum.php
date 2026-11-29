@@ -148,6 +148,7 @@ foreach ( $sim_products as $p ) {
 				<li><strong>Zoetzure lucht naast je stoel:</strong> opgedroogde koffie in de bekerhouder, kruimels in de naden en een vergeten flesje in het armsteunvak gaan gisten zodra het warm wordt. Lees hoe je <a href="<?php echo esc_url( home_url( '/autoparfum/middenconsole-bekerhouders-schoonmaken-geur/' ) ); ?>">middenconsole en bekerhouders schoonmaakt</a>, inclusief deurvakken en plakkerige resten.</li>
 				<li><strong>Naalden en muffe lucht na de kerstboom:</strong> een echte boom laat naalden, hars en een natte stam achter in de kofferbak, en dat vocht ruikt een week later muf. Lees hoe je <a href="<?php echo esc_url( home_url( '/autoparfum/kerstboom-vervoeren-auto-naalden-hars/' ) ); ?>">een kerstboom vervoert zonder naalden en hars in je auto</a>, en hoe je daarna alles weer droog en schoon krijgt.</li>
 				<li><strong>Bedompte lucht na de wintersport:</strong> natte skikleding en klamme skischoenen staan uren in een warme, gesloten auto, en thuis ruik je dat in matten en bekleding. Lees hoe je <a href="<?php echo esc_url( home_url( '/autoparfum/wintersport-auto-skikleding-geur/' ) ); ?>">natte skispullen slim vervoert en de auto na de wintersport weer droog krijgt</a>.</li>
+				<li><strong>Vastgevroren portier en een vochtige vloer:</strong> een vieze of versleten deurrubber laat bij elke bui wat water binnen, en dat ruik je later in de matten. Lees hoe je <a href="<?php echo esc_url( home_url( '/autoparfum/deurrubbers-auto-onderhouden-geur/' ) ); ?>">deurrubbers schoonmaakt en onderhoudt, zodat je auto droog en fris blijft</a>.</li>
 			</ul>
 			<p>Is de auto fris, dan doen een paar sprays op de matten of onder de stoel de rest.</p>
 
@@ -252,6 +253,7 @@ foreach ( $sim_products as $p ) {
 				<li><a href="<?php echo esc_url( home_url( '/autoparfum/middenconsole-bekerhouders-schoonmaken-geur/' ) ); ?>">Middenconsole en bekerhouders schoonmaken: plakkerige resten en geur verwijderen</a>. Waarom de console gaat ruiken, wat je nodig hebt, het stappenplan in zeven stappen, vaste bekerhouders, pook, deurvakken en hoe je het netjes houdt.</li>
 				<li><a href="<?php echo esc_url( home_url( '/autoparfum/kerstboom-vervoeren-auto-naalden-hars/' ) ); ?>">Kerstboom in de auto vervoeren: naalden en hars voorkomen</a>. Waarom een boom je interieur vies maakt, hoe je de auto voorbereidt, binnen of op het dak, en hoe je naalden, hars en vocht na afloop verwijdert.</li>
 				<li><a href="<?php echo esc_url( home_url( '/autoparfum/wintersport-auto-skikleding-geur/' ) ); ?>">Wintersport met de auto: skikleding en geur voorkomen</a>. Waarom natte skispullen zo ruiken, de auto klaarmaken voor vertrek, ventileren onderweg, skischoenen en kleding inpakken voor de terugweg en wat je thuis direct doet.</li>
+				<li><a href="<?php echo esc_url( home_url( '/autoparfum/deurrubbers-auto-onderhouden-geur/' ) ); ?>">Deurrubbers onderhouden: vastvriezen en muffe geur voorkomen</a>. Hoe rubbers geur veroorzaken, slechte rubbers herkennen, schoonmaken en verzorgen stap voor stap, de winter en wanneer je ze vervangt.</li>
 			</ul>
 		</div>
 	</div>
