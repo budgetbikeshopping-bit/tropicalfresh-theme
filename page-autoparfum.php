@@ -150,6 +150,7 @@ foreach ( $sim_products as $p ) {
 				<li><strong>Bedompte lucht na de wintersport:</strong> natte skikleding en klamme skischoenen staan uren in een warme, gesloten auto, en thuis ruik je dat in matten en bekleding. Lees hoe je <a href="<?php echo esc_url( home_url( '/autoparfum/wintersport-auto-skikleding-geur/' ) ); ?>">natte skispullen slim vervoert en de auto na de wintersport weer droog krijgt</a>.</li>
 				<li><strong>Vastgevroren portier en een vochtige vloer:</strong> een vieze of versleten deurrubber laat bij elke bui wat water binnen, en dat ruik je later in de matten. Lees hoe je <a href="<?php echo esc_url( home_url( '/autoparfum/deurrubbers-auto-onderhouden-geur/' ) ); ?>">deurrubbers schoonmaakt en onderhoudt, zodat je auto droog en fris blijft</a>.</li>
 				<li><strong>Slootlucht zodra je de voorruit sproeit:</strong> oud water in het reservoir van de ruitensproeier gaat stinken, en de luchtinlaat zuigt die lucht zo de cabine in. Lees hoe je <a href="<?php echo esc_url( home_url( '/autoparfum/ruitensproeier-stinkt-geur-auto/' ) ); ?>">het reservoir schoonmaakt en voorkomt dat de lucht terugkomt</a>.</li>
+				<li><strong>Uitlaatlucht in de cabine:</strong> dat is geen geur om te overstemmen, want uitlaatgassen bevatten onder meer koolmonoxide. Lees hoe je <a href="<?php echo esc_url( home_url( '/autoparfum/uitlaatgaslucht-in-auto-oorzaken/' ) ); ?>">herkent of de lucht van het verkeer of van je eigen auto komt en wat je direct doet</a>.</li>
 			</ul>
 			<p>Is de auto fris, dan doen een paar sprays op de matten of onder de stoel de rest.</p>
 
@@ -256,6 +257,7 @@ foreach ( $sim_products as $p ) {
 				<li><a href="<?php echo esc_url( home_url( '/autoparfum/wintersport-auto-skikleding-geur/' ) ); ?>">Wintersport met de auto: skikleding en geur voorkomen</a>. Waarom natte skispullen zo ruiken, de auto klaarmaken voor vertrek, ventileren onderweg, skischoenen en kleding inpakken voor de terugweg en wat je thuis direct doet.</li>
 				<li><a href="<?php echo esc_url( home_url( '/autoparfum/deurrubbers-auto-onderhouden-geur/' ) ); ?>">Deurrubbers onderhouden: vastvriezen en muffe geur voorkomen</a>. Hoe rubbers geur veroorzaken, slechte rubbers herkennen, schoonmaken en verzorgen stap voor stap, de winter en wanneer je ze vervangt.</li>
 				<li><a href="<?php echo esc_url( home_url( '/autoparfum/ruitensproeier-stinkt-geur-auto/' ) ); ?>">Ruitensproeier stinkt: muffe geur uit het reservoir halen</a>. Waarom je de sproeier binnen ruikt, drie geuren en hun oorzaak, het reservoir schoonmaken stap voor stap, wat je beter niet doet en minder geur tijdens het sproeien.</li>
+				<li><a href="<?php echo esc_url( home_url( '/autoparfum/uitlaatgaslucht-in-auto-oorzaken/' ) ); ?>">Uitlaatgaslucht in de auto: oorzaken en wat je doet</a>. Eerst de veiligheid, van buiten of van je eigen auto, veelvoorkomende oorzaken, uitlaatlucht van het verkeer voor je en de restgeur uit het interieur halen.</li>
 			</ul>
 		</div>
 	</div>
