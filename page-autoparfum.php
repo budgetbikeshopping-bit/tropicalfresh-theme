@@ -151,6 +151,7 @@ foreach ( $sim_products as $p ) {
 				<li><strong>Vastgevroren portier en een vochtige vloer:</strong> een vieze of versleten deurrubber laat bij elke bui wat water binnen, en dat ruik je later in de matten. Lees hoe je <a href="<?php echo esc_url( home_url( '/autoparfum/deurrubbers-auto-onderhouden-geur/' ) ); ?>">deurrubbers schoonmaakt en onderhoudt, zodat je auto droog en fris blijft</a>.</li>
 				<li><strong>Slootlucht zodra je de voorruit sproeit:</strong> oud water in het reservoir van de ruitensproeier gaat stinken, en de luchtinlaat zuigt die lucht zo de cabine in. Lees hoe je <a href="<?php echo esc_url( home_url( '/autoparfum/ruitensproeier-stinkt-geur-auto/' ) ); ?>">het reservoir schoonmaakt en voorkomt dat de lucht terugkomt</a>.</li>
 				<li><strong>Uitlaatlucht in de cabine:</strong> dat is geen geur om te overstemmen, want uitlaatgassen bevatten onder meer koolmonoxide. Lees hoe je <a href="<?php echo esc_url( home_url( '/autoparfum/uitlaatgaslucht-in-auto-oorzaken/' ) ); ?>">herkent of de lucht van het verkeer of van je eigen auto komt en wat je direct doet</a>.</li>
+				<li><strong>Muffe lucht na het stomen:</strong> stoom maakt vuil en geur los uit stof, maar vocht dat achterblijft gaat binnen een paar dagen muf ruiken. Lees <a href="<?php echo esc_url( home_url( '/autoparfum/auto-interieur-stomen-stoomreiniger/' ) ); ?>">waar stoom wel en niet geschikt voor is en hoe je goed laat drogen</a>.</li>
 			</ul>
 			<p>Is de auto fris, dan doen een paar sprays op de matten of onder de stoel de rest.</p>
 
@@ -258,6 +259,7 @@ foreach ( $sim_products as $p ) {
 				<li><a href="<?php echo esc_url( home_url( '/autoparfum/deurrubbers-auto-onderhouden-geur/' ) ); ?>">Deurrubbers onderhouden: vastvriezen en muffe geur voorkomen</a>. Hoe rubbers geur veroorzaken, slechte rubbers herkennen, schoonmaken en verzorgen stap voor stap, de winter en wanneer je ze vervangt.</li>
 				<li><a href="<?php echo esc_url( home_url( '/autoparfum/ruitensproeier-stinkt-geur-auto/' ) ); ?>">Ruitensproeier stinkt: muffe geur uit het reservoir halen</a>. Waarom je de sproeier binnen ruikt, drie geuren en hun oorzaak, het reservoir schoonmaken stap voor stap, wat je beter niet doet en minder geur tijdens het sproeien.</li>
 				<li><a href="<?php echo esc_url( home_url( '/autoparfum/uitlaatgaslucht-in-auto-oorzaken/' ) ); ?>">Uitlaatgaslucht in de auto: oorzaken en wat je doet</a>. Eerst de veiligheid, van buiten of van je eigen auto, veelvoorkomende oorzaken, uitlaatlucht van het verkeer voor je en de restgeur uit het interieur halen.</li>
+				<li><a href="<?php echo esc_url( home_url( '/autoparfum/auto-interieur-stomen-stoomreiniger/' ) ); ?>">Auto-interieur stomen: wanneer het helpt en waar je oppast</a>. Wat stoom doet, waar het goed werkt, waar je voorzichtig bent (leer, hemelbekleding, elektronica, gordels), een stappenplan en muffe geur voorkomen na het stomen.</li>
 			</ul>
 		</div>
 	</div>
