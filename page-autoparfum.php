@@ -153,6 +153,7 @@ foreach ( $sim_products as $p ) {
 				<li><strong>Uitlaatlucht in de cabine:</strong> dat is geen geur om te overstemmen, want uitlaatgassen bevatten onder meer koolmonoxide. Lees hoe je <a href="<?php echo esc_url( home_url( '/autoparfum/uitlaatgaslucht-in-auto-oorzaken/' ) ); ?>">herkent of de lucht van het verkeer of van je eigen auto komt en wat je direct doet</a>.</li>
 				<li><strong>Muffe lucht na het stomen:</strong> stoom maakt vuil en geur los uit stof, maar vocht dat achterblijft gaat binnen een paar dagen muf ruiken. Lees <a href="<?php echo esc_url( home_url( '/autoparfum/auto-interieur-stomen-stoomreiniger/' ) ); ?>">waar stoom wel en niet geschikt voor is en hoe je goed laat drogen</a>.</li>
 				<li><strong>Zand en kruimels onder de stoelen:</strong> wat de stofzuiger laat liggen, neemt vocht op uit natte schoenen en jassen en gaat op den duur muf ruiken. Lees hoe je <a href="<?php echo esc_url( home_url( '/autoparfum/auto-stofzuigen-interieur-grondig/' ) ); ?>">de auto in een vaste volgorde stofzuigt, ook onder de stoelrails en in de naden</a>.</li>
+				<li><strong>Muffe lucht uit de ventilatie na de herfst:</strong> bladeren verstoppen de afvoer onder de voorruit, het water blijft staan en gaat rotten, en de luchtinlaat zuigt die lucht zo de cabine in. Lees hoe je <a href="<?php echo esc_url( home_url( '/autoparfum/waterafvoer-voorruit-bladeren-schoonmaken/' ) ); ?>">de waterafvoer onder de voorruit vrijmaakt en test met water</a>.</li>
 			</ul>
 			<p>Is de auto fris, dan doen een paar sprays op de matten of onder de stoel de rest.</p>
 
@@ -262,6 +263,7 @@ foreach ( $sim_products as $p ) {
 				<li><a href="<?php echo esc_url( home_url( '/autoparfum/uitlaatgaslucht-in-auto-oorzaken/' ) ); ?>">Uitlaatgaslucht in de auto: oorzaken en wat je doet</a>. Eerst de veiligheid, van buiten of van je eigen auto, veelvoorkomende oorzaken, uitlaatlucht van het verkeer voor je en de restgeur uit het interieur halen.</li>
 				<li><a href="<?php echo esc_url( home_url( '/autoparfum/auto-interieur-stomen-stoomreiniger/' ) ); ?>">Auto-interieur stomen: wanneer het helpt en waar je oppast</a>. Wat stoom doet, waar het goed werkt, waar je voorzichtig bent (leer, hemelbekleding, elektronica, gordels), een stappenplan en muffe geur voorkomen na het stomen.</li>
 				<li><a href="<?php echo esc_url( home_url( '/autoparfum/auto-stofzuigen-interieur-grondig/' ) ); ?>">Auto stofzuigen: zo zuig je het interieur grondig, ook op lastige plekken</a>. Waarom stofzuigen ook om geur draait, wat je nodig hebt, de vaste volgorde van matten tot kofferbak, huisdierharen, strooizout en roosters, en hoe vaak je het doet.</li>
+				<li><a href="<?php echo esc_url( home_url( '/autoparfum/waterafvoer-voorruit-bladeren-schoonmaken/' ) ); ?>">Bladeren onder de voorruit: waterafvoer schoonmaken tegen muffe geur</a>. Waarom bladeren voor geur zorgen, een verstopte afvoer herkennen, schoonmaken in vijf stappen, de geur daarna uit de cabine halen en de afvoer vrij houden.</li>
 			</ul>
 		</div>
 	</div>
