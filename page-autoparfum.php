@@ -154,6 +154,7 @@ foreach ( $sim_products as $p ) {
 				<li><strong>Muffe lucht na het stomen:</strong> stoom maakt vuil en geur los uit stof, maar vocht dat achterblijft gaat binnen een paar dagen muf ruiken. Lees <a href="<?php echo esc_url( home_url( '/autoparfum/auto-interieur-stomen-stoomreiniger/' ) ); ?>">waar stoom wel en niet geschikt voor is en hoe je goed laat drogen</a>.</li>
 				<li><strong>Zand en kruimels onder de stoelen:</strong> wat de stofzuiger laat liggen, neemt vocht op uit natte schoenen en jassen en gaat op den duur muf ruiken. Lees hoe je <a href="<?php echo esc_url( home_url( '/autoparfum/auto-stofzuigen-interieur-grondig/' ) ); ?>">de auto in een vaste volgorde stofzuigt, ook onder de stoelrails en in de naden</a>.</li>
 				<li><strong>Muffe lucht uit de ventilatie na de herfst:</strong> bladeren verstoppen de afvoer onder de voorruit, het water blijft staan en gaat rotten, en de luchtinlaat zuigt die lucht zo de cabine in. Lees hoe je <a href="<?php echo esc_url( home_url( '/autoparfum/waterafvoer-voorruit-bladeren-schoonmaken/' ) ); ?>">de waterafvoer onder de voorruit vrijmaakt en test met water</a>.</li>
+				<li><strong>Zure lucht na gemorste koffie:</strong> koffie met melk of suiker verzuurt in de bekleding en ruikt pas na een paar dagen. Begin koud, dep en spoel, en laat alles goed drogen. Zo haal je <a href="<?php echo esc_url( home_url( '/autoparfum/koffie-gemorst-auto-vlek-geur/' ) ); ?>">een koffievlek en de geur uit stoel en vloer</a>.</li>
 			</ul>
 			<p>Is de auto fris, dan doen een paar sprays op de matten of onder de stoel de rest.</p>
 
@@ -264,6 +265,7 @@ foreach ( $sim_products as $p ) {
 				<li><a href="<?php echo esc_url( home_url( '/autoparfum/auto-interieur-stomen-stoomreiniger/' ) ); ?>">Auto-interieur stomen: wanneer het helpt en waar je oppast</a>. Wat stoom doet, waar het goed werkt, waar je voorzichtig bent (leer, hemelbekleding, elektronica, gordels), een stappenplan en muffe geur voorkomen na het stomen.</li>
 				<li><a href="<?php echo esc_url( home_url( '/autoparfum/auto-stofzuigen-interieur-grondig/' ) ); ?>">Auto stofzuigen: zo zuig je het interieur grondig, ook op lastige plekken</a>. Waarom stofzuigen ook om geur draait, wat je nodig hebt, de vaste volgorde van matten tot kofferbak, huisdierharen, strooizout en roosters, en hoe vaak je het doet.</li>
 				<li><a href="<?php echo esc_url( home_url( '/autoparfum/waterafvoer-voorruit-bladeren-schoonmaken/' ) ); ?>">Bladeren onder de voorruit: waterafvoer schoonmaken tegen muffe geur</a>. Waarom bladeren voor geur zorgen, een verstopte afvoer herkennen, schoonmaken in vijf stappen, de geur daarna uit de cabine halen en de afvoer vrij houden.</li>
+				<li><a href="<?php echo esc_url( home_url( '/autoparfum/koffie-gemorst-auto-vlek-geur/' ) ); ?>">Koffie gemorst in de auto: vlek en geur uit stoel en vloer halen</a>. Waarom koffie later gaat stinken, de eerste vijf minuten na het morsen, de vlek per materiaal verwijderen en morsen voorkomen.</li>
 			</ul>
 		</div>
 	</div>
