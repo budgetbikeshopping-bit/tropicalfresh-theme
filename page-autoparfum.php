@@ -156,6 +156,7 @@ foreach ( $sim_products as $p ) {
 				<li><strong>Muffe lucht uit de ventilatie na de herfst:</strong> bladeren verstoppen de afvoer onder de voorruit, het water blijft staan en gaat rotten, en de luchtinlaat zuigt die lucht zo de cabine in. Lees hoe je <a href="<?php echo esc_url( home_url( '/autoparfum/waterafvoer-voorruit-bladeren-schoonmaken/' ) ); ?>">de waterafvoer onder de voorruit vrijmaakt en test met water</a>.</li>
 				<li><strong>Zure lucht na gemorste koffie:</strong> koffie met melk of suiker verzuurt in de bekleding en ruikt pas na een paar dagen. Begin koud, dep en spoel, en laat alles goed drogen. Zo haal je <a href="<?php echo esc_url( home_url( '/autoparfum/koffie-gemorst-auto-vlek-geur/' ) ); ?>">een koffievlek en de geur uit stoel en vloer</a>.</li>
 				<li><strong>Leaseauto of huurauto inleveren:</strong> een rook-, honden- of vochtgeur valt bij de inspectie direct op, en snel overspuiten wekt eerder argwaan. Begin een week van tevoren en lees hoe je <a href="<?php echo esc_url( home_url( '/autoparfum/leaseauto-inleveren-interieur-geur/' ) ); ?>">het interieur schoon en geurvrij oplevert</a>.</li>
+				<li><strong>Hondenharen en kattenharen in de bekleding:</strong> haren haken zich vast in de stof en houden huidvet en vocht vast, en daar komt een muffe dierengeur vandaan. Maak ze eerst los met een rubberen handschoen en lees hoe je <a href="<?php echo esc_url( home_url( '/autoparfum/huisdierharen-auto-verwijderen/' ) ); ?>">huisdierharen uit stoel en kofferbak haalt</a>.</li>
 			</ul>
 			<p>Is de auto fris, dan doen een paar sprays op de matten of onder de stoel de rest.</p>
 
@@ -268,6 +269,7 @@ foreach ( $sim_products as $p ) {
 				<li><a href="<?php echo esc_url( home_url( '/autoparfum/waterafvoer-voorruit-bladeren-schoonmaken/' ) ); ?>">Bladeren onder de voorruit: waterafvoer schoonmaken tegen muffe geur</a>. Waarom bladeren voor geur zorgen, een verstopte afvoer herkennen, schoonmaken in vijf stappen, de geur daarna uit de cabine halen en de afvoer vrij houden.</li>
 				<li><a href="<?php echo esc_url( home_url( '/autoparfum/koffie-gemorst-auto-vlek-geur/' ) ); ?>">Koffie gemorst in de auto: vlek en geur uit stoel en vloer halen</a>. Waarom koffie later gaat stinken, de eerste vijf minuten na het morsen, de vlek per materiaal verwijderen en morsen voorkomen.</li>
 				<li><a href="<?php echo esc_url( home_url( '/autoparfum/leaseauto-inleveren-interieur-geur/' ) ); ?>">Leaseauto of huurauto inleveren: interieur schoon en geurvrij opleveren</a>. Waarom geur meetelt bij het inleveren, een planning vanaf een week van tevoren, veelvoorkomende geurproblemen en een checklist voor de inleverdag.</li>
+				<li><a href="<?php echo esc_url( home_url( '/autoparfum/huisdierharen-auto-verwijderen/' ) ); ?>">Huisdierharen in de auto: hond- en kattenharen uit stoel en kofferbak halen</a>. Waarom haren zo vast blijven zitten, losmaken voor het zuigen, de aanpak per materiaal en haren voorkomen na elke rit.</li>
 			</ul>
 		</div>
 	</div>
