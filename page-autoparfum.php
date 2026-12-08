@@ -157,6 +157,7 @@ foreach ( $sim_products as $p ) {
 				<li><strong>Zure lucht na gemorste koffie:</strong> koffie met melk of suiker verzuurt in de bekleding en ruikt pas na een paar dagen. Begin koud, dep en spoel, en laat alles goed drogen. Zo haal je <a href="<?php echo esc_url( home_url( '/autoparfum/koffie-gemorst-auto-vlek-geur/' ) ); ?>">een koffievlek en de geur uit stoel en vloer</a>.</li>
 				<li><strong>Leaseauto of huurauto inleveren:</strong> een rook-, honden- of vochtgeur valt bij de inspectie direct op, en snel overspuiten wekt eerder argwaan. Begin een week van tevoren en lees hoe je <a href="<?php echo esc_url( home_url( '/autoparfum/leaseauto-inleveren-interieur-geur/' ) ); ?>">het interieur schoon en geurvrij oplevert</a>.</li>
 				<li><strong>Hondenharen en kattenharen in de bekleding:</strong> haren haken zich vast in de stof en houden huidvet en vocht vast, en daar komt een muffe dierengeur vandaan. Maak ze eerst los met een rubberen handschoen en lees hoe je <a href="<?php echo esc_url( home_url( '/autoparfum/huisdierharen-auto-verwijderen/' ) ); ?>">huisdierharen uit stoel en kofferbak haalt</a>.</li>
+				<li><strong>Doffe, glimmende leren stoelen:</strong> huidvet en zweet blijven op het leer liggen en geven na een tijd een zurige lucht in de naden. Reinig met weinig vocht, laat goed drogen en lees hoe je <a href="<?php echo esc_url( home_url( '/autoparfum/leren-autostoelen-onderhouden/' ) ); ?>">leren autostoelen reinigt en voedt</a>.</li>
 			</ul>
 			<p>Is de auto fris, dan doen een paar sprays op de matten of onder de stoel de rest.</p>
 
@@ -270,6 +271,7 @@ foreach ( $sim_products as $p ) {
 				<li><a href="<?php echo esc_url( home_url( '/autoparfum/koffie-gemorst-auto-vlek-geur/' ) ); ?>">Koffie gemorst in de auto: vlek en geur uit stoel en vloer halen</a>. Waarom koffie later gaat stinken, de eerste vijf minuten na het morsen, de vlek per materiaal verwijderen en morsen voorkomen.</li>
 				<li><a href="<?php echo esc_url( home_url( '/autoparfum/leaseauto-inleveren-interieur-geur/' ) ); ?>">Leaseauto of huurauto inleveren: interieur schoon en geurvrij opleveren</a>. Waarom geur meetelt bij het inleveren, een planning vanaf een week van tevoren, veelvoorkomende geurproblemen en een checklist voor de inleverdag.</li>
 				<li><a href="<?php echo esc_url( home_url( '/autoparfum/huisdierharen-auto-verwijderen/' ) ); ?>">Huisdierharen in de auto: hond- en kattenharen uit stoel en kofferbak halen</a>. Waarom haren zo vast blijven zitten, losmaken voor het zuigen, de aanpak per materiaal en haren voorkomen na elke rit.</li>
+				<li><a href="<?php echo esc_url( home_url( '/autoparfum/leren-autostoelen-onderhouden/' ) ); ?>">Leren autostoelen onderhouden: reinigen en voeden zonder uitdrogen</a>. Waarom leer onderhoud nodig heeft, stap voor stap stofzuigen, reinigen, drogen en voeden, hoe vaak je dat doet en welke fouten je vermijdt.</li>
 			</ul>
 		</div>
 	</div>
