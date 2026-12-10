@@ -41,15 +41,11 @@ add_filter( 'style_loader_tag', function ( $tag, $handle ) {
 	return $tag;
 }, 10, 2 );
 
-/** LCP-afbeelding op de homepage voorladen. */
-add_action( 'wp_head', function () {
-	if ( is_front_page() ) {
-		printf(
-			'<link rel="preload" as="image" href="%s" type="image/webp" fetchpriority="high">' . "\n",
-			esc_url( get_template_directory_uri() . '/assets/img/cutout_vanilla.webp?v=' . SIM_VERSION )
-		);
-	}
-}, 2 );
+/*
+ * Geen preload voor de homepage-hero: de foto staat met fetchpriority in de HTML en
+ * heeft een srcset. De oude preload haalde nog het losse Vanilla-flesje op, dat pas
+ * onder de vouw staat, en concurreerde zo met de echte LCP-afbeelding (PSI 10 dec).
+ */
 
 /**
  * Snelheid: render-blokkerende CSS die op de pagina niets doet uit de wachtrij
