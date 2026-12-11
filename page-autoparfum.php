@@ -160,6 +160,7 @@ foreach ( $sim_products as $p ) {
 				<li><strong>Doffe, glimmende leren stoelen:</strong> huidvet en zweet blijven op het leer liggen en geven na een tijd een zurige lucht in de naden. Reinig met weinig vocht, laat goed drogen en lees hoe je <a href="<?php echo esc_url( home_url( '/autoparfum/leren-autostoelen-onderhouden/' ) ); ?>">leren autostoelen reinigt en voedt</a>.</li>
 				<li><strong>Stallucht na de manege of boerderij:</strong> mest, modder en hooi komen mee met laarzen en rijspullen en nestelen zich in tapijt en matten. Laat mest eerst opdrogen, borstel en zuig het weg en lees hoe je <a href="<?php echo esc_url( home_url( '/autoparfum/stallucht-mest-auto-geur-verwijderen/' ) ); ?>">stallucht uit de auto haalt</a>.</li>
 				<li><strong>Kruitlucht na oud en nieuw:</strong> vuurwerkrook hecht zich aan jassen, matten en stoelbekleding, en as en snippers komen mee met je schoenen. Lucht de auto, zuig as eerst droog weg en lees hoe je <a href="<?php echo esc_url( home_url( '/autoparfum/vuurwerk-kruitlucht-auto/' ) ); ?>">vuurwerklucht uit de auto haalt</a>.</li>
+				<li><strong>Kauwgom en gesmolten snoep:</strong> plakresten trekken stof en haren aan en geven bij warm weer een zoetzure lucht. Maak kauwgom eerst hard met ijs, los suiker op met lauw water en lees hoe je <a href="<?php echo esc_url( home_url( '/autoparfum/kauwgom-snoep-auto-verwijderen/' ) ); ?>">kauwgom en snoep uit de bekleding haalt</a>.</li>
 			</ul>
 			<p>Is de auto fris, dan doen een paar sprays op de matten of onder de stoel de rest.</p>
 
@@ -276,6 +277,7 @@ foreach ( $sim_products as $p ) {
 				<li><a href="<?php echo esc_url( home_url( '/autoparfum/leren-autostoelen-onderhouden/' ) ); ?>">Leren autostoelen onderhouden: reinigen en voeden zonder uitdrogen</a>. Waarom leer onderhoud nodig heeft, stap voor stap stofzuigen, reinigen, drogen en voeden, hoe vaak je dat doet en welke fouten je vermijdt.</li>
 				<li><a href="<?php echo esc_url( home_url( '/autoparfum/stallucht-mest-auto-geur-verwijderen/' ) ); ?>">Stallucht in de auto: mest, modder en paardengeur verwijderen</a>. Waar stallucht vandaan komt, mest en modder uit matten en bekleding halen, lastige plekken als kofferbak en ventilatie, en voorkomen na elk bezoek.</li>
 				<li><a href="<?php echo esc_url( home_url( '/autoparfum/vuurwerk-kruitlucht-auto/' ) ); ?>">Vuurwerk en kruitlucht in de auto: geur na oud en nieuw verwijderen</a>. Waar de kruitlucht vandaan komt, in vier stappen van luchten tot interieurfilter, en hoe je het bij de volgende jaarwisseling voorkomt.</li>
+				<li><a href="<?php echo esc_url( home_url( '/autoparfum/kauwgom-snoep-auto-verwijderen/' ) ); ?>">Kauwgom en snoep in de auto: plakresten uit stoel, mat en bekleding halen</a>. Waarom je kauwgom eerst hard maakt, hoe je suikerresten oplost, de aanpak per materiaal en wat je beter niet doet.</li>
 			</ul>
 		</div>
 	</div>
