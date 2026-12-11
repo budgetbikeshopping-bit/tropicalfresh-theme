@@ -15,7 +15,7 @@ get_header();
 	<?php
 	// Herstel in een tap: toon de leverbare geuren direct op de 404.
 	if ( function_exists( 'wc_get_products' ) ) :
-		$sim_404_prod = wc_get_products( array( 'status' => 'publish', 'stock_status' => 'instock', 'limit' => 3, 'orderby' => 'menu_order', 'order' => 'ASC' ) );
+		$sim_404_prod = wc_get_products( array( 'status' => 'publish', 'stock_status' => 'instock', 'limit' => 3, 'exclude' => sim_actie_uitsluiten(), 'orderby' => 'menu_order', 'order' => 'ASC' ) );
 		if ( $sim_404_prod ) : ?>
 	<div class="wrap" style="margin-top: 56px; text-align: left;">
 		<div class="cards">

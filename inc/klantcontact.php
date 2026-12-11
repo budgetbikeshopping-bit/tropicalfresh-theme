@@ -398,6 +398,9 @@ function sim_winkelwagen_2plus1( $op_afrekenen = false ) {
 	if ( ! function_exists( 'WC' ) || ! WC()->cart || ! sim_promo_active() ) {
 		return;
 	}
+	if ( sim_actie_in_wagen() ) {
+		return; // het actiepakket is al voordeliger dan de 2+1 set: niets extra aanbieden
+	}
 	$ids    = sim_promo_ids();
 	$v      = 0;
 	$a      = 0;

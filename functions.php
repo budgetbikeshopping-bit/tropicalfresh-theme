@@ -6,7 +6,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'SIM_VERSION', '1.5.21' );
+define( 'SIM_VERSION', '1.5.22' );
 
 /* ---------- setup ---------- */
 
@@ -535,8 +535,11 @@ require_once get_template_directory() . '/inc/feed-duo.php';
 /* AI-zoekmachines: eigen llms.txt, FAQPage-schema uit de zichtbare vragen, auteur en homepage-schema. Zie inc/ai-zoek.php. */
 require_once get_template_directory() . '/inc/ai-zoek.php';
 
-/* Sinterklaas-mailing nov 2026 (alleen actief zolang de wachtrij bestaat): inc/sint-mailing.php */
-require_once get_template_directory() . '/inc/sint-mailing.php';
+/* Eigen DKIM-handtekening op alle mail (inc/afzender.php) en de voorraadactie van dec 2026: 5 flesjes voor
+   de prijs van 3 (inc/actie.php, page-actie.php) met de mailing naar kopers van 2022 (inc/actie-mailing.php). */
+require_once get_template_directory() . '/inc/afzender.php';
+require_once get_template_directory() . '/inc/actie.php';
+require_once get_template_directory() . '/inc/actie-mailing.php';
 
 /* Sneller afrekenen (12 nov): los flesje direct naar afrekenen, kortere kassa, minder scripts. Zie inc/kassa.php. */
 require_once get_template_directory() . '/inc/kassa.php';

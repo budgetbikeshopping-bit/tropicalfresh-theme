@@ -572,7 +572,7 @@ add_filter( 'wc_facebook_is_crawler_request', function ( $is_crawler, $user_agen
 		return true;
 	}
 	// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- alleen lezen of het een toevoeglink is
-	if ( isset( $_GET['sim_duo'] ) || isset( $_GET['add-to-cart'] ) || isset( $_GET['sim_add'] ) ) {
+	if ( isset( $_GET['sim_duo'] ) || isset( $_GET['add-to-cart'] ) || isset( $_GET['sim_add'] ) || isset( $_GET['sim_actie'] ) ) {
 		$eigen = (string) wp_parse_url( home_url(), PHP_URL_HOST );
 		$van   = isset( $_SERVER['HTTP_REFERER'] ) ? (string) wp_parse_url( esc_url_raw( wp_unslash( $_SERVER['HTTP_REFERER'] ) ), PHP_URL_HOST ) : '';
 		$eigen_site = '' !== $van && ( $van === $eigen || substr( $van, -strlen( '.' . $eigen ) ) === '.' . $eigen );

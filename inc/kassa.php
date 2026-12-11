@@ -145,7 +145,7 @@ add_action( 'wp_loaded', function () {
 	}
 }, 5 );
 add_action( 'template_redirect', function () {
-	if ( isset( $_GET['sim_duo'] ) || ! empty( $_GET['sim_add'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+	if ( isset( $_GET['sim_duo'] ) || isset( $_GET['sim_actie'] ) || ! empty( $_GET['sim_add'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended
 		sim_kassa_fb_uitstel(); // voor de sim_duo- en sim_add-doorverwijzingen (template_redirect, prioriteit 10)
 	}
 }, 1 );
