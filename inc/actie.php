@@ -19,8 +19,8 @@ const SIM_ACTIE_FLESJES = 5;
 
 /** Id van het actieproduct, 0 als het er niet is. */
 function sim_actie_id() {
-	static $id = null;
-	if ( null === $id ) {
+	static $id = 0; // 0 niet onthouden: het product kan in hetzelfde verzoek nog komen
+	if ( ! $id ) {
 		$p  = get_page_by_path( SIM_ACTIE_SLUG, OBJECT, 'product' );
 		$id = $p ? (int) $p->ID : 0;
 	}

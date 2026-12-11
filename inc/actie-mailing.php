@@ -84,6 +84,11 @@ function sim_actie_mail_tekst( $afmeld ) {
 
 /** Een mail versturen. Ook gebruikt voor de testmail naar de eigen mailbox. */
 function sim_actie_verstuur( $aan ) {
+	// Nooit een mail met een verkeerd bedrag: onderwerp en kop noemen 19,90.
+	if ( false === strpos( SIM_ACTIE_ONDERWERP, number_format( sim_actie_prijs(), 2, ',', '.' ) ) ) {
+		sim_actie_log( 'niet verstuurd: de prijs van het actieproduct past niet bij de mail' );
+		return false;
+	}
 	$afmeld  = sim_actie_afmeldlink( $aan );
 	$tekst   = sim_actie_mail_tekst( $afmeld );
 	$headers = array(
