@@ -184,6 +184,13 @@ add_action( 'sim_actie_portie', function () {
 		sim_actie_meld( 'De mailing wacht: de prijs van het actiepakket is anders dan de prijs in de mail.' );
 		return;
 	}
+	// Wachtstand (11 dec): tot sim_actie_wacht_dkim_tot gaat er niets weg zonder onze handtekening, ook niet naar
+	// Gmail. Zonder handtekening toont Gmail "via s691..." en verbergt het de afbeeldingen. Daarna gaat de rest toch.
+	$wacht_tot = (int) get_option( 'sim_actie_wacht_dkim_tot', 0 );
+	if ( $wacht_tot && time() < $wacht_tot && ! sim_dkim_klaar() ) {
+		set_transient( 'sim_actie_status', 'wacht op DNS-record tf1._domainkey tot ' . wp_date( 'j-n H:i', $wacht_tot ), DAY_IN_SECONDS );
+		return;
+	}
 	// Slot: INSERT IGNORE is atomair (add_option niet helemaal). Een slot ouder dan 10 minuten is van een vastgelopen run.
 	global $wpdb;
 	// phpcs:disable WordPress.DB.DirectDatabaseQuery
