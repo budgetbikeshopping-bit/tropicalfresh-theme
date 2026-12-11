@@ -60,7 +60,7 @@ function sim_actie_mail_html( $afmeld ) {
 		'{{PRIJS}}'        => esc_html( sim_actie_bedrag( sim_actie_prijs() ) ),
 		'{{PERFLES}}'      => esc_html( sim_actie_bedrag( sim_actie_prijs() / SIM_ACTIE_FLESJES ) ),
 		'{{EINDE}}'        => esc_html( sim_actie_einde_tekst() ),
-		'{{WAARSCHUWING}}' => esc_html( sim_actie_waarschuwing() ),
+		'{{WAARSCHUWING}}' => esc_html( substr( sim_actie_waarschuwing(), strlen( 'Gevaar. ' ) ) ), // 'Gevaar.' staat vet in het sjabloon
 		'{{LINK}}'         => esc_url( sim_actie_mail_link( 'knop' ) ),
 		'{{LINKBEELD}}'    => esc_url( sim_actie_mail_link( 'beeld' ) ),
 		'{{BEELD}}'        => esc_url( get_template_directory_uri() . '/assets/img/actie-5-flesjes.jpg?v=1' ),
