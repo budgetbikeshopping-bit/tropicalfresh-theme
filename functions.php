@@ -788,6 +788,7 @@ add_action( 'template_redirect', function () {
 			}
 		}
 		if ( $toegevoegd ) {
+			sim_codes_eraf(); // een code gaat niet samen met de set en blokkeert anders de hele afrekenpagina
 			$v    = wc_get_product( $ids['vanilla'] );
 			$a    = wc_get_product( $ids['apple'] );
 			$som  = ( $v && $a ) ? sim_duo_setprijs() : 0.0;
@@ -920,7 +921,9 @@ add_action(
 		if (bezig) { clearTimeout(bezig); }
 		bezig = setTimeout(function () {
 			bezig = null;
-			fetch(window.location.href, { credentials: 'same-origin', cache: 'no-store' })
+			// removed_item: anders wist WooCommerce bij dit stille verzoek de lijst voor 'Ongedaan maken?'.
+			var u = new URL(window.location.href); u.hash = ''; u.searchParams.set('removed_item', '1');
+			fetch(u.toString(), { credentials: 'same-origin', cache: 'no-store' })
 				.then(function (r) { return r.ok ? r.text() : null; })
 				.then(function (html) {
 					if (!html) { return; }

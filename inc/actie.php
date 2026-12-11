@@ -82,6 +82,28 @@ function sim_actie_waarschuwing() {
 	return 'Gevaar. Licht ontvlambare vloeistof en damp. Buiten het bereik van kinderen houden. Verwijderd houden van warmte, hete oppervlakken, vonken, open vuur en andere ontstekingsbronnen. Niet roken.';
 }
 
+/** 'open', 'voorbij' (liep en is afgelopen) of 'dicht' (nog niet begonnen of uitgezet). */
+function sim_actie_fase() {
+	if ( sim_actie_open() ) {
+		return 'open';
+	}
+	$was_aan = sim_actie_id() && ( get_option( 'sim_actie_aan' ) || sim_actie_is_proef() );
+	return $was_aan && new DateTimeImmutable( 'now' ) > sim_actie_einde() ? 'voorbij' : 'dicht';
+}
+
+/**
+ * Een kortingscode gaat niet samen met een aanbieding. Staat er al een code in de winkelwagen, dan halen we
+ * hem eraf; anders weigert WooCommerce de hele afrekenpagina ('problemen met de artikelen in je winkelwagen').
+ */
+function sim_codes_eraf() {
+	if ( function_exists( 'WC' ) && WC()->cart && WC()->cart->get_applied_coupons() ) {
+		WC()->cart->remove_coupons();
+		WC()->cart->calculate_totals();
+		wc_clear_notices();
+		wc_add_notice( 'Je kortingscode is vervallen: die gaat niet samen met deze aanbieding.', 'notice' );
+	}
+}
+
 /** Zit het actiepakket in de winkelwagen? */
 function sim_actie_in_wagen() {
 	if ( ! sim_actie_id() || ! function_exists( 'WC' ) || ! WC()->cart ) {
@@ -124,6 +146,9 @@ add_action( 'template_redirect', function () {
 	if ( isset( $_GET['proef'] ) && sim_actie_is_proef() && ! headers_sent() ) {
 		setcookie( 'sim_actie_proef', sim_actie_proefsleutel(), time() + DAY_IN_SECONDS, '/', '', true, true );
 	}
+	if ( $op_pagina && ! $bestellen && 'voorbij' === sim_actie_fase() ) {
+		return; // page-actie.php zegt dan dat de actie is afgelopen
+	}
 	if ( ! sim_actie_open() ) {
 		// Niet cachen door browsers: 302, want de actie kan later weer aan.
 		wp_safe_redirect( sim_duo_url(), 302 );
@@ -146,13 +171,27 @@ add_action( 'template_redirect', function () {
 		$bezorging = 'NL' === sim_klant_land()
 			? 'Gratis verzonden in Nederland.'
 			: 'Verzending naar België: ' . sim_actie_bedrag( SIM_VERZENDKOSTEN_BE ) . '.';
-		wc_add_notice( sprintf( 'Je actiepakket staat klaar: %d flesjes van 60 ml voor %s. %s', SIM_ACTIE_FLESJES, sim_actie_bedrag( sim_actie_prijs() ), $bezorging ), 'success' );
+		sim_codes_eraf();
+		wc_add_notice(
+			1 === (int) WC()->cart->get_cart_contents_count()
+				? sprintf( 'Je actiepakket staat klaar: %d flesjes van 60 ml voor %s. %s', SIM_ACTIE_FLESJES, sim_actie_bedrag( sim_actie_prijs() ), $bezorging )
+				: 'Je actiepakket zit in je bestelling. Controleer hieronder je aantallen. ' . $bezorging,
+			'success'
+		);
 		wp_safe_redirect( wc_get_checkout_url() );
 		exit;
 	}
 	wp_safe_redirect( home_url( '/actie/' ) );
 	exit;
 }, 9 );
+
+/** Niet vindbaar via de zoekfunctie van de site. */
+add_action( 'pre_get_posts', function ( $q ) {
+	if ( ! is_admin() && '' !== (string) $q->get( 's' ) ) {
+		$pg = get_page_by_path( 'actie' );
+		$q->set( 'post__not_in', array_merge( (array) $q->get( 'post__not_in' ), sim_actie_uitsluiten(), $pg ? array( (int) $pg->ID ) : array() ) );
+	}
+} );
 
 /** De actiepagina niet in Google: hij is tijdelijk en alleen voor wie de mail krijgt. */
 add_filter( 'rank_math/frontend/robots', function ( $robots ) {
