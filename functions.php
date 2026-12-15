@@ -544,6 +544,9 @@ require_once get_template_directory() . '/inc/actie-mailing.php';
 /* Sneller afrekenen (12 nov): los flesje direct naar afrekenen, kortere kassa, minder scripts. Zie inc/kassa.php. */
 require_once get_template_directory() . '/inc/kassa.php';
 
+/* Factuur als PDF bij elke betaalde bestelling, per mail naar onszelf en met een knop in wp-admin. Zie inc/factuur.php. */
+require_once get_template_directory() . '/inc/factuur.php';
+
 /**
  * Afmelden voor mailings: /?sim_afmelden=<base64 e-mail>&k=<hmac>. De hmac voorkomt
  * dat iemand anders je kan afmelden. Afmeldingen gaan op een suppressielijst die
