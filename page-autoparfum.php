@@ -175,7 +175,7 @@ foreach ( $sim_products as $p ) {
 			<?php endif; ?>
 			</p>
 			<h3>Wisselen per seizoen</h3>
-			<p>In de herfst en winter, als de ramen dicht blijven en de verwarming aan staat, voelt een warme geur als Creamy Vanilla vertrouwd. In het voorjaar en de zomer, of na een grondige schoonmaakbeurt, past een frisse groene geur als Juicy Green Apple vaak beter. Met twee flesjes in het handschoenenkastje wissel je per seizoen of per stemming. Wat je per seizoen verder anders doet met vocht, hitte en doseren, lees je in <a href="<?php echo esc_url( home_url( '/autoparfum/autoparfum-per-seizoen/' ) ); ?>">autoparfum per seizoen</a>.</p>
+			<p>In de herfst en winter, als de ramen dicht blijven en de verwarming aan staat, voelt een warme geur als Creamy Vanilla vertrouwd. In het voorjaar en de zomer, of na een grondige schoonmaakbeurt, past een frisse groene geur als Juicy Green Apple vaak beter. Met twee flesjes in het handschoenenkastje wissel je per seizoen of per stemming. Wat je per seizoen verder anders doet met vocht, hitte en doseren, lees je in <a href="<?php echo esc_url( home_url( '/autoparfum/autoparfum-per-seizoen/' ) ); ?>">autoparfum per seizoen</a>. Zit de oude geur nog in de matten, lees dan eerst hoe je <a href="<?php echo esc_url( home_url( '/autoparfum/autogeur-wisselen-nieuwe-geur/' ) ); ?>">van autogeur wisselt zonder geurmix</a>.</p>
 			<p>Wil je weten welke vorm bij jouw ritten past, lees dan hoe je <a href="<?php echo esc_url( home_url( '/autoparfum/beste-autoparfum-kiezen/' ) ); ?>">de beste autoparfum kiest</a>. Zoek je een geur voor iemand anders, dan helpen onze tips voor <a href="<?php echo esc_url( home_url( '/autoparfum/autoparfum-cadeau/' ) ); ?>">autoparfum als cadeau</a>.</p>
 
 			<h2>Veelgestelde vragen over autoparfum</h2>
@@ -286,6 +286,7 @@ foreach ( $sim_products as $p ) {
 				<li><a href="<?php echo esc_url( home_url( '/autoparfum/ijs-binnenkant-autoruit/' ) ); ?>">IJs aan de binnenkant van de autoruit: oorzaak, oplossing en muffe geur</a>. Waarom de ruit van binnen bevriest, de meest voorkomende vochtbronnen, het ijs veilig verwijderen en hoe je het voorkomt.</li>
 				<li><a href="<?php echo esc_url( home_url( '/autoparfum/vapelucht-auto-e-sigaret-geur/' ) ); ?>">Vapelucht in de auto verwijderen: waas en zoete geur weg</a>. Waarom damp van een e-sigaret anders is dan rooklucht, waar de film zich vastzet, de aanpak in stappen en hoe je voorkomt dat de geur terugkomt.</li>
 				<li><a href="<?php echo esc_url( home_url( '/autoparfum/oliebollen-frituurlucht-auto-geur/' ) ); ?>">Oliebollen en frituurlucht in de auto: vet en poedersuiker weg</a>. Waarom frituurlucht blijft hangen, de aanpak in stappen, vetvlekken per materiaal en hoe je het bij de volgende jaarwisseling voorkomt.</li>
+				<li><a href="<?php echo esc_url( home_url( '/autoparfum/autogeur-wisselen-nieuwe-geur/' ) ); ?>">Van autogeur wisselen: zo stap je schoon over op een nieuwe geur</a>. Waarom twee geuren door elkaar tegenvallen, het stappenplan met een korte pauze, wat je doet als je niet wilt wachten en wanneer wisselen een goed idee is.</li>
 			</ul>
 		</div>
 	</div>
