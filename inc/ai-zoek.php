@@ -210,7 +210,9 @@ add_action( 'template_redirect', function () {
 	if ( function_exists( 'is_cart' ) && ( is_cart() || is_checkout() || is_account_page() ) ) {
 		return;
 	}
-	if ( ! is_front_page() && ! is_page() && ! is_single() ) {
+	// De shop is een archief, maar toont ook een h2 "Veelgestelde vragen" met h3-vragen.
+	$is_shop = function_exists( 'is_shop' ) && is_shop();
+	if ( ! is_front_page() && ! is_page() && ! is_single() && ! $is_shop ) {
 		return;
 	}
 	ob_start( 'sim_ai_faq_buffer' );
