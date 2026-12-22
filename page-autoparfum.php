@@ -112,6 +112,7 @@ foreach ( $sim_products as $p ) {
 			<ul>
 				<li><strong>Muffe lucht of beslagen ruiten:</strong> bijna altijd vocht. Lees hoe je <a href="<?php echo esc_url( home_url( '/autoparfum/condens-vocht-auto/' ) ); ?>">vocht en condens uit de auto haalt</a>.</li>
 				<li><strong>Muffe lucht uit de roosters zodra de ventilator aangaat:</strong> dan zit het in het ventilatiesysteem. Lees waarom je <a href="<?php echo esc_url( home_url( '/autoparfum/airco-stinkt-muffe-geur-auto/' ) ); ?>">airco stinkt en hoe je dat oplost</a>. Is het filter ouder dan een jaar, lees dan hoe je <a href="<?php echo esc_url( home_url( '/autoparfum/interieurfilter-vervangen-muffe-geur/' ) ); ?>">het interieurfilter zelf vervangt</a>.</li>
+				<li><strong>Beslagen ruiten en een klamme auto in de winter:</strong> de airco haalt ook dan vocht uit de lucht. Lees wanneer je <a href="<?php echo esc_url( home_url( '/autoparfum/airco-in-de-winter-gebruiken/' ) ); ?>">de airco in de winter aanzet</a> en waar de grenzen liggen.</li>
 				<li><strong>Rooklucht:</strong> die zit in bekleding, hemel en interieurfilter. Lees hoe je <a href="<?php echo esc_url( home_url( '/autoparfum/rooklucht-uit-de-auto/' ) ); ?>">rooklucht uit de auto haalt</a>.</li>
 				<li><strong>Zoete vapelucht en een vettige film:</strong> damp van een e-sigaret zet zich als laagje op ruiten, dashboard en hemel. Lees hoe je <a href="<?php echo esc_url( home_url( '/autoparfum/vapelucht-auto-e-sigaret-geur/' ) ); ?>">vapelucht uit de auto haalt</a>.</li>
 				<li><strong>Een andere hardnekkige vieze geur:</strong> volg het <a href="<?php echo esc_url( home_url( '/autoparfum/vieze-geur-auto-verwijderen/' ) ); ?>">stappenplan om vieze geur te verwijderen</a>.</li>
@@ -297,6 +298,7 @@ foreach ( $sim_products as $p ) {
 				<li><a href="<?php echo esc_url( home_url( '/autoparfum/rubbergeur-auto-nieuwe-matten-banden/' ) ); ?>">Rubbergeur in de auto: nieuwe matten en banden in de kofferbak</a>. Onschuldig of technisch herkennen, matten laten uitluchten, banden vervoeren zonder lucht en wat je doet als de geur al in het interieur zit.</li>
 				<li><a href="<?php echo esc_url( home_url( '/autoparfum/milieustraat-tuinafval-grofvuil-auto-geur/' ) ); ?>">Naar de milieustraat: tuinafval en grofvuil vervoeren zonder geur</a>. De auto beschermen met een zeil, verpakken wat kan lekken, nalopen na het lossen en wat je doet als er toch iets is gelekt.</li>
 				<li><a href="<?php echo esc_url( home_url( '/autoparfum/kerstdiner-eten-vervoeren-auto-geur/' ) ); ?>">Kerstdiner vervoeren in de auto: gemorste jus, soep en etensgeur voorkomen</a>. De stabielste plek voor pannen en schalen, alles vastzetten, wat je direct doet als er toch iets morst en hoe je de etenslucht na afloop wegkrijgt.</li>
+				<li><a href="<?php echo esc_url( home_url( '/autoparfum/airco-in-de-winter-gebruiken/' ) ); ?>">Airco in de winter gebruiken: ontwasemen, vocht afvoeren en muffe geur voorkomen</a>. Wat de airco in de koude maanden doet, wanneer je hem aanzet, waarom hij bij vorst soms niets lijkt te doen en hoe je de ventilatie instelt op een natte dag.</li>
 			</ul>
 		</div>
 	</div>
