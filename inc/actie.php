@@ -185,6 +185,30 @@ add_action( 'template_redirect', function () {
 	exit;
 }, 9 );
 
+/**
+ * Staan de actiepagina en het actieproduct op concept (sinds 22 dec 2026), dan geven hun adressen een 404.
+ * De links in de actiemails blijven werken: ze gaan door naar de 2+1 set. 302, want de actie kan later terugkomen.
+ */
+add_action( 'template_redirect', function () {
+	if ( ! is_404() ) {
+		return;
+	}
+	$pad = trim( (string) wp_parse_url( isset( $_SERVER['REQUEST_URI'] ) ? wp_unslash( $_SERVER['REQUEST_URI'] ) : '', PHP_URL_PATH ), '/' ); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput
+	if ( 'actie' !== $pad && 'product/' . SIM_ACTIE_SLUG !== $pad ) {
+		return;
+	}
+	$utm = array();
+	foreach ( $_GET as $k => $v ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+		if ( 0 === strpos( (string) $k, 'utm_' ) && is_string( $v ) ) {
+			$utm[ sanitize_key( $k ) ] = sanitize_text_field( wp_unslash( $v ) );
+		}
+	}
+	nocache_headers();
+	do_action( 'litespeed_control_set_nocache', 'voorraadactie op concept: doorverwijzing naar de set' );
+	wp_safe_redirect( $utm ? add_query_arg( array_map( 'rawurlencode', $utm ), sim_duo_url() ) : sim_duo_url(), 302 );
+	exit;
+}, 8 );
+
 /** Niet vindbaar via de zoekfunctie van de site. */
 add_action( 'pre_get_posts', function ( $q ) {
 	if ( ! is_admin() && '' !== (string) $q->get( 's' ) ) {
