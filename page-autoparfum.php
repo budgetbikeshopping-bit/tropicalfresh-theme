@@ -177,7 +177,7 @@ foreach ( $sim_products as $p ) {
 			<p>Is de auto fris, dan doen een paar sprays op de matten of onder de stoel de rest.</p>
 
 			<h2>Welke geur kies je?</h2>
-			<p>Onze collectie is bewust klein. <a href="<?php echo esc_url( home_url( '/product/creamy-vanilla-autoparfum/' ) ); ?>">Creamy Vanilla</a> is warm en zoet, fijn op koude dagen en rustige ritten. <a href="<?php echo esc_url( home_url( '/product/juicy-green-apple-autoparfum/' ) ); ?>">Juicy Green Apple</a> is fris en fruitig. Twijfel je? De <a href="<?php echo esc_url( home_url( '/geurwijzer/' ) ); ?>">geurwijzer</a> helpt je in &eacute;&eacute;n vraag kiezen.
+			<p>Onze collectie is bewust klein. <a href="<?php echo esc_url( home_url( '/product/creamy-vanilla-autoparfum/' ) ); ?>">Creamy Vanilla</a> is warm en zoet, fijn op koude dagen en rustige ritten. <a href="<?php echo esc_url( home_url( '/product/juicy-green-apple-autoparfum/' ) ); ?>">Juicy Green Apple</a> is fris en fruitig. Twijfel je? De <a href="<?php echo esc_url( home_url( '/geurwijzer/' ) ); ?>">geurwijzer</a> helpt je in &eacute;&eacute;n vraag kiezen. Wil je het per situatie bekijken, gebruik dan het keuzeschema in <a href="<?php echo esc_url( home_url( '/autoparfum/welke-geur-voor-in-de-auto/' ) ); ?>">welke geur voor in de auto</a>.
 			<?php if ( $sim_set_prijs > 0 ) : ?>
 				Of neem ze allebei met de <a href="<?php echo esc_url( $sim_duo->get_permalink() ); ?>">2+1 set</a>: je krijgt er dan automatisch een extra Juicy Green Apple gratis bij.
 			<?php endif; ?>
@@ -303,6 +303,7 @@ foreach ( $sim_products as $p ) {
 				<li><a href="<?php echo esc_url( home_url( '/autoparfum/airco-in-de-winter-gebruiken/' ) ); ?>">Airco in de winter gebruiken: ontwasemen, vocht afvoeren en muffe geur voorkomen</a>. Wat de airco in de koude maanden doet, wanneer je hem aanzet, waarom hij bij vorst soms niets lijkt te doen en hoe je de ventilatie instelt op een natte dag.</li>
 				<li><a href="<?php echo esc_url( home_url( '/autoparfum/wijn-bier-gemorst-auto-vlek-geur/' ) ); ?>">Wijn of bier gemorst in de auto: vlek en gistlucht uit stoel en kofferbak halen</a>. Wat je direct na het morsen doet, de aanpak per materiaal, welke bekende trucs je beter overslaat en hoe je flessen en kratten veilig vervoert.</li>
 				<li><a href="<?php echo esc_url( home_url( '/autoparfum/make-up-vlekken-auto-verwijderen/' ) ); ?>">Make-up vlekken in de auto: foundation, lippenstift en nagellak verwijderen</a>. De aanpak per soort make-up en per materiaal, waarom je oppast met nagellakremover en wat je doet als er een parfumflesje is gelekt.</li>
+				<li><a href="<?php echo esc_url( home_url( '/autoparfum/welke-geur-voor-in-de-auto/' ) ); ?>">Welke geur voor in de auto? Keuzeschema per rit, weer en passagier</a>. Warm, fris of eerst even niets: een schema per situatie, waar je op let met kinderen, hond of klanten en hoe je een geur in je eigen auto test.</li>
 			</ul>
 		</div>
 	</div>
